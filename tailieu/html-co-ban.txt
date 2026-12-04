@@ -1,0 +1,4 @@
+HTML CƠ BẢN
+1. HTML dùng để tạo cấu trúc trang web.
+2. Một số thẻ: h1, p, a, img, div.
+3. Ví dụ: <h1>Xin chào</h1>

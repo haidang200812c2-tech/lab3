@@ -1,0 +1,4 @@
+C++ NHẬP MÔN
+1. C++ là ngôn ngữ lập trình phổ biến.
+2. Dùng cout để xuất dữ liệu.
+3. Ví dụ: cout << "Xin chao";

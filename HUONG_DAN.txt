@@ -1,0 +1,9 @@
+WEBSITE CHIA SE TAI LIEU CNTT - ANH THUC TE
+
+1. Mo thu muc bang Visual Studio Code.
+2. Mo index.html bang Chrome hoac Live Server.
+3. index.html: noi dung; style.css: giao dien; script.js: tim kiem va loc.
+4. assets: 4 anh thuc te nguoi dung da gui va anh minh hoa mon hoc.
+5. tailieu: 4 tai lieu mau co the tai xuong.
+6. Bieu mau lien he chi minh hoa, chua co may chu.
+7. Tat ca anh luu trong assets, khong can Internet.

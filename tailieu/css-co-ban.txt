@@ -1,0 +1,4 @@
+CSS CƠ BẢN
+1. CSS dùng để trang trí giao diện.
+2. color: màu chữ; background: màu nền.
+3. Ví dụ: h1 { color: blue; }

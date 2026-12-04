@@ -1,0 +1,4 @@
+PYTHON NHẬP MÔN
+1. Python là ngôn ngữ lập trình dễ học.
+2. Ví dụ: print("Xin chào")
+3. Biến: ten = "Sinh viên"

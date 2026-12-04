@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kho Tài Liệu CNTT - Chia sẻ tài liệu học tập</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#trang-chu">📘 KHO TÀI LIỆU CNTT</a>
+      <nav aria-label="Menu chính">
+        <a href="#trang-chu">Trang chủ</a>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#tai-lieu">Tài liệu</a>
+        <a href="#hinh-anh">Hình ảnh</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="trang-chu" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="tag">HỌC CNTT DỄ DÀNG HƠN</span>
+          <h1>Chia sẻ tài liệu<br><span>Công nghệ thông tin</span></h1>
+          <p>Nơi tổng hợp tài liệu học tập cơ bản dành cho sinh viên CNTT. Tìm kiếm, tham khảo và tải tài liệu miễn phí.</p>
+          <a class="btn" href="#tai-lieu">Khám phá tài liệu →</a>
+        </div>
+        <img class="hero-img" src="assets/anh-lop-hoc.jpg" alt="Sinh viên thực hành lập trình trên máy tính">
+      </div>
+    </section>
+
+    <section id="gioi-thieu" class="container section">
+      <h2>Giới thiệu website</h2>
+      <p class="intro">Website được xây dựng nhằm hỗ trợ sinh viên năm nhất ngành CNTT tiếp cận các kiến thức lập trình cơ bản. Nội dung được phân chia theo từng môn học để dễ tìm kiếm và sử dụng.</p>
+      <div class="benefits">
+        <div>📚 <strong>Tài liệu dễ hiểu</strong><p>Nội dung ngắn gọn, phù hợp người mới học.</p></div>
+        <div>🔎 <strong>Tìm kiếm nhanh</strong><p>Tìm tài liệu theo tên hoặc môn học.</p></div>
+        <div>⬇️ <strong>Tải miễn phí</strong><p>Tải tài liệu mẫu về máy để ôn tập.</p></div>
+      </div>
+    </section>
+
+    <section id="tai-lieu" class="section documents">
+      <div class="container">
+        <h2>Kho tài liệu học tập</h2>
+        <p class="section-desc">Chọn môn học bạn quan tâm hoặc nhập tên tài liệu để tìm kiếm.</p>
+        <div class="filters">
+          <input id="timKiem" type="search" placeholder="Nhập tên tài liệu cần tìm..." aria-label="Tìm kiếm tài liệu">
+          <select id="locMon" aria-label="Lọc theo môn học">
+            <option value="tat-ca">Tất cả môn học</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="python">Python</option>
+            <option value="cpp">C++</option>
+          </select>
+        </div>
+        <div class="cards" id="danhSach">
+          <article class="card" data-mon="html" data-ten="html cấu trúc trang web">
+            <img src="assets/mon-1.svg" alt="Minh họa môn HTML">
+            <div class="card-body"><span class="pill">HTML</span><h3>HTML cơ bản</h3><p>Tìm hiểu thẻ HTML và cách tạo một trang web đơn giản.</p><a class="btn small" href="tailieu/html-co-ban.txt" download>Tải tài liệu</a></div>
+          </article>
+          <article class="card" data-mon="css" data-ten="css thiết kế giao diện">
+            <img src="assets/mon-2.svg" alt="Minh họa môn CSS">
+            <div class="card-body"><span class="pill">CSS</span><h3>CSS cơ bản</h3><p>Học cách thay đổi màu sắc, cỡ chữ và bố cục trang web.</p><a class="btn small" href="tailieu/css-co-ban.txt" download>Tải tài liệu</a></div>
+          </article>
+          <article class="card" data-mon="python" data-ten="python lập trình cơ bản">
+            <img src="assets/mon-3.svg" alt="Minh họa môn Python">
+            <div class="card-body"><span class="pill">Python</span><h3>Python nhập môn</h3><p>Làm quen với biến, câu lệnh điều kiện và vòng lặp.</p><a class="btn small" href="tailieu/python-co-ban.txt" download>Tải tài liệu</a></div>
+          </article>
+          <article class="card" data-mon="cpp" data-ten="c++ lập trình cơ bản">
+            <img src="assets/mon-4.svg" alt="Minh họa môn C++">
+            <div class="card-body"><span class="pill">C++</span><h3>C++ nhập môn</h3><p>Tìm hiểu cách nhập xuất dữ liệu và viết chương trình đầu tiên.</p><a class="btn small" href="tailieu/cpp-co-ban.txt" download>Tải tài liệu</a></div>
+          </article>
+        </div>
+        <p id="khongCo" class="empty" hidden>Không tìm thấy tài liệu phù hợp.</p>
+      </div>
+    </section>
+
+
+    <!-- Hình ảnh thực tế của quá trình học tập -->
+    <section id="hinh-anh" class="container section">
+      <h2>Hình ảnh học tập CNTT</h2>
+      <p class="section-desc">Hình ảnh thực tế trong quá trình học tập, làm bài và thực hành thiết kế website CNTT.</p>
+      <div class="photo-grid">
+        <figure><img src="assets/anh-lop-hoc.jpg" alt="Máy tính trong lớp học đang mở Visual Studio Code" loading="lazy"><figcaption>Thực hành Visual Studio Code trên lớp</figcaption></figure>
+        <figure><img src="assets/anh-portfolio.jpg" alt="Trang Portfolio hiển thị trên trình duyệt" loading="lazy"><figcaption>Kết quả thiết kế trang Portfolio</figcaption></figure>
+        <figure><img src="assets/anh-tai-lieu.jpg" alt="Laptop mở tài liệu ôn tập và học tập" loading="lazy"><figcaption>Ôn tập kiến thức HTML và CSS</figcaption></figure>
+        <figure><img src="assets/anh-viet-code.jpg" alt="Thực hành viết mã HTML trên laptop ASUS" loading="lazy"><figcaption>Viết code HTML trên laptop</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="lien-he" class="container section contact">
+      <h2>Liên hệ và góp ý</h2>
+      <p>Bạn có thể gửi góp ý hoặc đề xuất tài liệu mới bằng biểu mẫu dưới đây.</p>
+      <form id="formLienHe">
+        <label for="hoTen">Họ và tên</label>
+        <input id="hoTen" type="text" placeholder="Nhập họ và tên" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Nhập email" required>
+        <label for="noiDung">Nội dung</label>
+        <textarea id="noiDung" rows="4" placeholder="Nhập nội dung góp ý" required></textarea>
+        <button class="btn" type="submit">Gửi góp ý</button>
+        <p id="thongBao" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><div class="container">© 2026 Kho Tài Liệu CNTT | Website bài tập sinh viên</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
